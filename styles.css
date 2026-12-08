@@ -362,3 +362,20 @@ body{font-size:16px;line-height:1.6}
 #contact .contact-card-label,#contact .contact-details a { color:#4f3140; }
 #contact .contact-details a:hover { color:#672642; text-decoration-thickness:2px; }
 #contact .contact-details a:focus-visible { outline-color:#672642; }
+
+/* Native, no-data workflow explorer. */
+#workflow-lab { scroll-margin-top:95px; }
+.workflow-lab { display:grid; grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr); align-items:start; gap:clamp(24px,5vw,68px); }
+.workflow-lab .lab-intro h2 { margin:14px 0; font-size:clamp(34px,4.4vw,56px); letter-spacing:-.055em; }
+.workflow-lab .lab-intro p { max-width:36ch; color:#493a40; margin:0 0 17px; }
+.lab-cases { display:grid; gap:8px; }
+.lab-cases details { background:#fffaf3; border:1px solid #ddc9bd; border-radius:10px; }
+.lab-cases details[open] { border-color:#9c5e65; }
+.lab-cases summary { cursor:pointer; min-height:45px; padding:12px 16px; color:#39202f; font-weight:800; }
+.lab-cases summary:hover { background:#f8e6d7; border-radius:9px; }
+.lab-cases summary:focus-visible { outline:2px solid #692840; outline-offset:2px; }
+.lab-cases dl { display:grid; gap:12px; margin:0; padding:0 16px 16px; }
+.lab-cases dl div { padding-top:10px; border-top:1px solid #ebdbce; }
+.lab-cases dt { color:#643149; font-weight:800; font-size:13px; }
+.lab-cases dd { margin:4px 0 0; color:#34242e; font-size:15px; line-height:1.5; }
+@media (max-width:760px) { .workflow-lab { grid-template-columns:1fr; } }

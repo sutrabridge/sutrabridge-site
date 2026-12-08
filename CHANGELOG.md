@@ -60,3 +60,8 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 - Darkened the solid footer and removed its redundant examples link. Kept the note identifying concept work.
 - Switched the static footer to dark text on a light background. Enlarged the note, copyright and navigation, and kept the redundant link removed.
 - Isolated the footer above the page-wide glow. Fixed low-contrast text and link hover states in the adjacent contact card.
+
+## 2026-12-08 — Problem-led homepage and workflow explorer
+
+- Reframed the hero around finding the root cause and building an appropriate tool; kept the orbit and all four practices.
+- Added a native workflow explorer covering finance close, ERP mismatches, document intake and enquiry follow-up. No uploads, saved data or integrations.
