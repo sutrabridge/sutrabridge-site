@@ -65,3 +65,8 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 
 - Reframed the hero around finding the root cause and building an appropriate tool; kept the orbit and all four practices.
 - Added a native workflow explorer covering finance close, ERP mismatches, document intake and enquiry follow-up. No uploads, saved data or integrations.
+
+## 2026-12-08 — Improve the tools clients already use
+
+- Clarified the homepage promise: diagnose the cause and improve the customer's existing website, store, ERP, finance and automation workflows instead of selling a replacement platform.
+- Gave the Workflow Explorer one labelled case per core service, starting with e-commerce checkout. Cases show investigation, changes inside existing systems and the day-to-day result.
