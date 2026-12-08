@@ -59,3 +59,4 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 - Removed the cursor-following glow beneath footer text. Increased text contrast and size on a solid dark background. Kept the motion effects elsewhere.
 - Darkened the solid footer and removed its redundant examples link. Kept the note identifying concept work.
 - Switched the static footer to dark text on a light background. Enlarged the note, copyright and navigation, and kept the redundant link removed.
+- Isolated the footer above the page-wide glow. Fixed low-contrast text and link hover states in the adjacent contact card.
