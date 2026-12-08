@@ -331,13 +331,27 @@ body{font-size:16px;line-height:1.6}
   .steps article,.industry-nav a,.industry-capabilities li,.button,.nav-cta,.nav-links a { transition:none; }
 }
 
-/* Keep footer copy readable instead of following the pointer with a bright glow. */
-#disclaimer { background:#140f17; color:#fbf5ef; }
-#disclaimer .footer-line, #disclaimer .footer-bottom { color:#d9cadb; font-size:12px; }
-#disclaimer .footer-disclaimer p { color:#e7dbe8; font-size:14px; line-height:1.65; }
-#disclaimer .footer-disclaimer h2 { color:#fff3e6; font-size:15px; }
-#disclaimer .footer-main, #disclaimer .footer-disclaimer { border-color:#64506a; }
-#disclaimer a { color:inherit; }
-#disclaimer .back-top { color:#e7dbe8; font-size:11px; }
-#disclaimer a:hover { color:#ffe0ab; }
-#disclaimer a:focus-visible { outline:2px solid #ffe0ab; outline-offset:4px; }
+/* Static reading surface: no gradient, muted text or reduced opacity. */
+#disclaimer {
+  background:#fff8ed; color:#241927;
+  padding:clamp(28px,4.5vw,52px) 0 clamp(22px,3vw,36px);
+  border-top:1px solid #c8b7a9;
+}
+#disclaimer .footer-main,#disclaimer .footer-disclaimer { border-color:#c8b7a9; }
+#disclaimer .footer-disclaimer { padding:22px 0; }
+#disclaimer .footer-disclaimer h2 { margin:0 0 8px; color:#241927; font:800 18px/1.3 var(--display); }
+#disclaimer .footer-disclaimer p { max-width:75ch; color:#241927; font-size:16px; line-height:1.65; }
+#disclaimer .footer-line,#disclaimer .footer-bottom { color:#382930; font-size:14px; line-height:1.55; }
+#disclaimer .footer-bottom { row-gap:6px; }
+#disclaimer .brand-footer { color:#241927; font-size:15px; }
+#disclaimer .brand-footer .brand-mark i { border-color:#57253c; }
+#disclaimer .back-top {
+  display:inline-flex; align-items:center; min-height:44px; padding:0 5px;
+  color:#672642; font-size:13px; font-weight:800; letter-spacing:.045em; white-space:nowrap;
+}
+#disclaimer a:hover { color:#672642; text-decoration:underline; text-underline-offset:4px; }
+#disclaimer a:focus-visible { outline:2px solid #672642; outline-offset:4px; }
+@media (max-width:440px) {
+  #disclaimer .footer-main { gap:5px 12px; }
+  #disclaimer .footer-bottom { flex-direction:column; align-items:flex-start; }
+}
