@@ -1,6 +1,6 @@
 # SutraBridge Technologies
 
-Responsive portfolio site for SutraBridge Technologies, positioning the studio around four core services: web and e-commerce, finance and reporting, ERP and integrations, and AI automation. The home page shows a sample online order, ERP entry, payment match and dashboard flow. The hero and industry sections use interactive SVG orbits, and the detailed order example uses static sample data and native HTML disclosures.
+Responsive portfolio site for SutraBridge Technologies, positioning the studio around four core services: web and e-commerce, finance and reporting, ERP and integrations, and AI automation. The homepage has a linked service orbit, page-wide cursor lighting, and a wide industry selector. The featured finance concept uses native HTML disclosures.
 
 ## Live site
 
@@ -16,7 +16,7 @@ Open `index.html` in a modern browser. Google Fonts load when an internet connec
 
 - Content starts with customer and team needs, then explains services in plain language.
 - The page includes a skip link, keyboard-visible focus, labelled navigation, an Escape-to-close mobile menu, responsive layouts, and reduced-motion handling.
-- Orbit nodes preview on mouse hover and keyboard focus. Click, tap or press Enter/Space to keep a selection open; activate it again or press Escape to close it. The same content stays readable as linked examples without JavaScript. Pointer motion is off for reduced-motion users.
+- The service orbit links to the four capability cards. The industry selector supports hover, click, tap and arrow-key navigation. Without JavaScript, sector links jump to visible content. Reduced-motion users get a static composition.
 - Finance and all three other services share the same resting color and hover treatment.
 - Concept demos are identified as concepts. Sample dashboard data is illustrative, not a business result.
 - The contact links use the owner-provided Gmail address and phone number. Confirm they can receive enquiries.

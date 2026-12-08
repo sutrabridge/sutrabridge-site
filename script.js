@@ -23,59 +23,72 @@ document.addEventListener('keydown', (event) => {
 
 document.querySelector('#year').textContent = new Date().getFullYear();
 
-// Keep the links and all examples readable if JavaScript is unavailable.
+// The industry selector preserves its anchors when JavaScript is unavailable.
 const canHover = window.matchMedia('(any-hover: hover) and (any-pointer: fine)');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-document.querySelectorAll('[data-explorer]').forEach((explorer) => {
-  const nodes = [...explorer.querySelectorAll('[data-orbit-node]')];
-  const details = nodes.map((node) => document.getElementById(node.hash.slice(1)));
-  if (details.some((detail) => !detail)) return;
-
-  let pinned = null;
-  const show = (active) => {
-    nodes.forEach((node, index) => {
-      const selected = node === active;
-      node.setAttribute('aria-expanded', String(selected));
-      details[index].hidden = !selected;
-    });
-  };
-  explorer.classList.add('is-enhanced');
-  nodes.forEach((node, index) => {
-    node.setAttribute('role', 'button');
-    node.setAttribute('aria-controls', details[index].id);
-    node.addEventListener('pointerenter', (event) => {
-      if (canHover.matches && event.pointerType === 'mouse') show(node);
-    });
-    node.addEventListener('focus', () => {
-      if (node.matches(':focus-visible')) show(node);
-    });
-    node.addEventListener('click', (event) => {
-      event.preventDefault();
-      pinned = pinned === node ? null : node;
-      show(pinned);
-    });
-    node.addEventListener('keydown', (event) => {
-      if (event.key === ' ') {
+const matrix = document.querySelector('.industry-matrix');
+if (matrix) {
+  const nav = matrix.querySelector('.industry-nav');
+  const tabs = [...nav.querySelectorAll('a[href^="#"]')];
+  const panels = tabs.map((tab) => document.getElementById(tab.hash.slice(1)));
+  if (tabs.length && panels.every(Boolean)) {
+    nav.setAttribute('role', 'tablist');
+    const select = (active) => {
+      tabs.forEach((tab, i) => {
+        const selected = i === active;
+        tab.setAttribute('aria-selected', String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        panels[i].hidden = !selected;
+      });
+    };
+    tabs.forEach((tab, i) => {
+      tab.id = 'industry-tab-' + (i + 1);
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', panels[i].id);
+      panels[i].setAttribute('role', 'tabpanel');
+      panels[i].setAttribute('aria-labelledby', tab.id);
+      panels[i].tabIndex = 0;
+      tab.addEventListener('pointerenter', (event) => {
+        if (canHover.matches && event.pointerType === 'mouse') select(i);
+      });
+      tab.addEventListener('click', (event) => {
         event.preventDefault();
-        node.click();
-      }
+        select(i);
+      });
+      tab.addEventListener('keydown', (event) => {
+        let next;
+        switch (event.key) {
+          case 'ArrowRight': next = (i + 1) % tabs.length; break;
+          case 'ArrowLeft': next = (i + tabs.length - 1) % tabs.length; break;
+          case 'Home': next = 0; break;
+          case 'End': next = tabs.length - 1; break;
+          case ' ': case 'Enter': next = i; break;
+          default: return;
+        }
+        event.preventDefault();
+        select(next);
+        tabs[next].focus();
+      });
     });
-  });
-  explorer.addEventListener('pointerleave', (event) => {
-    if (event.pointerType === 'mouse' && pinned) show(pinned);
-  });
-  explorer.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') {
-      pinned = null;
-      show(null);
-    }
-  });
-  explorer.addEventListener('focusout', (event) => {
-    if (pinned && !explorer.contains(event.relatedTarget)) show(pinned);
-  });
-  show(nodes[0]);
-});
+    matrix.classList.add('is-enhanced');
+    const incoming = tabs.findIndex((tab) => tab.hash === window.location.hash);
+    select(incoming < 0 ? 0 : incoming);
+  }
+}
+const aura = document.querySelector('.site-aura');
+if (aura) {
+  let frame = 0, x = 65, y = 20;
+  document.addEventListener('pointermove', (event) => {
+    if (!canHover.matches || reducedMotion.matches || event.pointerType !== 'mouse') return;
+    x = 100 * event.clientX / window.innerWidth;
+    y = 100 * event.clientY / window.innerHeight;
+    if (!frame) frame = requestAnimationFrame(() => {
+      aura.style.setProperty('--site-x', x.toFixed(1) + '%');
+      aura.style.setProperty('--site-y', y.toFixed(1) + '%');
+      frame = 0;
+    });
+  }, { passive: true });
+}
 
 // Move the art and light, not the hit area. Stop at rest and honor live preference changes.
 document.querySelectorAll('[data-gravity]').forEach((scene) => {
