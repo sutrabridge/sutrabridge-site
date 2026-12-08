@@ -1,6 +1,6 @@
 # SutraBridge Technologies
 
-Responsive portfolio site for SutraBridge Technologies, focused on accessible web design and development, e-commerce, practical AI, business operations, and industry-specific digital tools.
+Responsive portfolio site for SutraBridge Technologies, positioning the studio around four core services: web and e-commerce, finance and reporting, ERP and integrations, and AI automation. The home page shows a sample online order, ERP entry, payment match and dashboard flow. The interactive example uses static sample data and native HTML disclosures.
 
 ## Live site
 

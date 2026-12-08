@@ -31,3 +31,10 @@ Use the collapsible navigation through 760 pixels to keep the header within the 
 ## Parallel workspace setup
 
 The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`. Codex's isolated working copy is `work/codex-publish` on `codex/site-ux-disclosures`. Changes can be reviewed and merged when ready; GitHub Pages continues to publish from `main`.
+
+## 2026-12-08 — Connected services and finance workflow
+
+1. Repositioned the homepage around web and e-commerce, finance and reporting, ERP integration, and AI automation.
+2. Replaced the orbit and slide counter with an order-to-dashboard workflow, and changed the main action to “Discuss your workflow.”
+3. Added dedicated service cards and a keyboard-operable sample order walkthrough with no client claims or live integrations.
+4. Kept the static stack, existing contact routes, warm palette, and prior responsive navigation fix.
