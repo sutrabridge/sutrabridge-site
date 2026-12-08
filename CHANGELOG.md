@@ -24,6 +24,10 @@ Changes are recorded here in order and in Git history.
 1. Replaced the long, formal website disclaimer with a short note that explains concept examples and how project scope is agreed.
 2. Kept the copyright notice as a separate footer line and renamed the note link to “About these examples.”
 
+## 2026-12-08 — Tablet navigation
+
+Use the collapsible navigation through 760 pixels to keep the header within the viewport. Keep the existing page layout breakpoint at 640 pixels.
+
 ## Parallel workspace setup
 
 The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`. Codex's isolated working copy is `work/codex-publish` on `codex/site-ux-disclosures`. Changes can be reviewed and merged when ready; GitHub Pages continues to publish from `main`.
