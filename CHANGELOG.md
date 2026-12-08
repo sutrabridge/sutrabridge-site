@@ -38,3 +38,4 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 2. Replaced the orbit and slide counter with an order-to-dashboard workflow, and changed the main action to “Discuss your workflow.”
 3. Added dedicated service cards and a keyboard-operable sample order walkthrough with no client claims or live integrations.
 4. Kept the static stack, existing contact routes, warm palette, and prior responsive navigation fix.
+5. Adjusted headline sizing to keep its two phrases readable at desktop and narrow widths.

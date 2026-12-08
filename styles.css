@@ -86,7 +86,7 @@ body{font-size:16px;line-height:1.6}
 
 /* Connected services: readable workflow, headline and concept demo. */
 .hero { min-height: 590px; column-gap: clamp(28px, 5vw, 70px); }
-.hero h1 { font-size: clamp(2.1rem, 4.5vw, 4.1rem); letter-spacing: -.058em; line-height: 1.08; }
+.hero h1 { font-size: clamp(2rem, 4vw, 3.55rem); letter-spacing: -.058em; line-height: 1.08; }
 .hero-eyebrow { line-height: 1.6; }
 .hero-eyebrow .pulse { flex: 0 0 7px; }
 .hero-lede { max-width: 31rem; }
@@ -131,7 +131,7 @@ body{font-size:16px;line-height:1.6}
 @media (min-width: 1080px) { .service-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 740px) {
   .hero { grid-template-columns: 1fr; min-height: 0; padding-top: 48px; padding-bottom: 42px; row-gap: 32px; }
-  .hero h1 { font-size: clamp(2.16rem, 7vw, 3.3rem); }
+  .hero h1 { font-size: clamp(1.75rem, 7vw, 3.3rem); }
   .workflow-demo { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) { .service-grid { grid-template-columns: 1fr; } .service-grid .service-card { min-height: 0; } }
