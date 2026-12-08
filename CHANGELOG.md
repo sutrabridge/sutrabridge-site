@@ -39,3 +39,10 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 3. Added dedicated service cards and a keyboard-operable sample order walkthrough with no client claims or live integrations.
 4. Kept the static stack, existing contact routes, warm palette, and prior responsive navigation fix.
 5. Adjusted headline sizing to keep its two phrases readable at desktop and narrow widths.
+
+## 2026-12-08 — Interactive orbit redesign
+
+- Restored the hero graphic as a pointer-responsive orbit that explains a sample order, ERP handoff, payment match and dashboard.
+- Replaced the ordered industry rows with a five-node orbit and industry-specific example details. Mouse hover previews; click, keyboard and touch support reading a selection. Keep reduced-motion and no-script fallbacks.
+- Removed Finance & Reporting’s special green fill. All four service cards have the same resting and hover styles. Added hover feedback elsewhere and clarified the prototype-and-test approach.
+- Kept the static stack, illustrative examples and existing enquiry channels. No dependencies, new data handling or tracking.
