@@ -332,7 +332,7 @@ body{font-size:16px;line-height:1.6}
 }
 
 /* Keep footer copy readable instead of following the pointer with a bright glow. */
-#disclaimer { background:#251b2d; color:#fbf5ef; }
+#disclaimer { background:#140f17; color:#fbf5ef; }
 #disclaimer .footer-line, #disclaimer .footer-bottom { color:#d9cadb; font-size:12px; }
 #disclaimer .footer-disclaimer p { color:#e7dbe8; font-size:14px; line-height:1.65; }
 #disclaimer .footer-disclaimer h2 { color:#fff3e6; font-size:15px; }

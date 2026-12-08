@@ -57,3 +57,4 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 ## 2026-12-08 — Footer readability
 
 - Removed the cursor-following glow beneath footer text. Increased text contrast and size on a solid dark background. Kept the motion effects elsewhere.
+- Darkened the solid footer and removed its redundant examples link. Kept the note identifying concept work.
