@@ -387,3 +387,15 @@ body{font-size:16px;line-height:1.6}
 .lab-cases details[open] summary::after { content:"−"; }
 .lab-cases summary strong { display:block; font-weight:800; }
 .lab-domain { display:block; color:#633449; font-size:10px; font-weight:800; letter-spacing:.10em; margin-bottom:3px; }
+
+/* A short mission statement, secondary to the homepage offer. */
+.about-mission {
+  scroll-margin-top:105px; padding:clamp(25px,4vw,46px);
+  margin-bottom:clamp(45px,7vw,88px); background:#fffaf3;
+  border:1px solid #e3ccbc; border-left:4px solid #a74d45; border-radius:10px;
+}
+.about-mission h2 { margin:10px 0 8px; font:800 clamp(24px,3vw,36px)/1.15 var(--display); color:#3f202e; }
+.about-mission p { margin:0; max-width:65ch; color:#34262c; font-size:clamp(16px,1.55vw,19px); line-height:1.6; }
+@media (min-width:761px) {
+  .hero h1 { font-size:clamp(2rem,3.4vw,3.25rem); }
+}

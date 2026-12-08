@@ -70,3 +70,7 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 
 - Clarified the homepage promise: diagnose the cause and improve the customer's existing website, store, ERP, finance and automation workflows instead of selling a replacement platform.
 - Gave the Workflow Explorer one labelled case per core service, starting with e-commerce checkout. Cases show investigation, changes inside existing systems and the day-to-day result.
+
+## 2026-12-08 — Approved homepage and mission
+
+- Published the approved bottlenecks headline and introduction, and added a short mission in About SutraBridge. The Workflow Explorer, contact options and footer are unchanged.
