@@ -74,3 +74,9 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 ## 2026-12-08 — Approved homepage and mission
 
 - Published the approved bottlenecks headline and introduction, and added a short mission in About SutraBridge. The Workflow Explorer, contact options and footer are unchanged.
+
+## 2026-12-08 — Homepage flow and navigation
+
+- Restored the approved “Connect your systems. Cut manual work.” headline; kept the hero paragraph and mission copy.
+- Matched header links to the page sequence and added Workflow Explorer and About. Kept the contact button on desktop and added a matching entry inside the compact menu.
+- Ordered the page as services, workflow examples, industries, concept work, approach, About and contact. Adjusted the menu breakpoint and anchor offsets for the sticky header.

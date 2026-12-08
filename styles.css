@@ -399,3 +399,26 @@ body{font-size:16px;line-height:1.6}
 @media (min-width:761px) {
   .hero h1 { font-size:clamp(2rem,3.4vw,3.25rem); }
 }
+
+/* Header follows the reading order. Collapse before the longer menu can wrap. */
+.topbar { gap:20px; }
+.topbar .brand,.topbar .nav-cta { flex:none; white-space:nowrap; }
+.topbar .nav-links { gap:clamp(14px,1.6vw,24px); }
+.nav-links a { white-space:nowrap; }
+.nav-links .menu-contact { display:none; }
+#home,#services,#workflow-lab,#industries,#work,#approach,#about,#contact { scroll-margin-top:105px; }
+.about-mission { margin-top:clamp(30px,5vw,64px); }
+@media (max-width:1080px) {
+  .topbar { height:68px; padding:0 19px; }
+  .topbar .menu-toggle { display:block; border:0; background:transparent; color:var(--ink); font-size:22px; min-width:44px; min-height:44px; cursor:pointer; }
+  .topbar .nav-links {
+    display:none; position:absolute; top:68px; left:0; right:0; max-height:calc(100dvh - 68px);
+    overflow:auto; flex-direction:column; gap:0; background:var(--paper);
+    padding:8px 19px 12px; border-bottom:1px solid var(--line);
+  }
+  .topbar .nav-links.open { display:flex; }
+  .topbar .nav-links a { display:flex; align-items:center; min-height:44px; padding:6px 4px; }
+  .topbar .nav-links .menu-contact { display:flex; font-weight:800; }
+  .topbar .nav-cta { display:none; }
+  #home,#services,#workflow-lab,#industries,#work,#approach,#about,#contact { scroll-margin-top:83px; }
+}
