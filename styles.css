@@ -310,7 +310,6 @@ body{font-size:16px;line-height:1.6}
   background-image:radial-gradient(ellipse at var(--spot-x,50%) var(--spot-y,50%),#fff8e6,transparent 72%);
 }
 .contact-section { background:radial-gradient(ellipse at var(--spot-x,18%) var(--spot-y,38%),#8b4149,#4a1922 76%); }
-#disclaimer { background-image:radial-gradient(ellipse at var(--spot-x,68%) var(--spot-y,35%),#fae9d6,transparent 75%); }
 @media (any-hover:hover) {
   .steps article:hover { translate:0 -4px; box-shadow:0 10px 21px #5a32251a; }
   .button,.nav-cta,.nav-links a { transition:background-color .2s,color .2s,box-shadow .2s; }
@@ -331,3 +330,14 @@ body{font-size:16px;line-height:1.6}
   .commerce-mock,.steps article:hover { translate:none; }
   .steps article,.industry-nav a,.industry-capabilities li,.button,.nav-cta,.nav-links a { transition:none; }
 }
+
+/* Keep footer copy readable instead of following the pointer with a bright glow. */
+#disclaimer { background:#251b2d; color:#fbf5ef; }
+#disclaimer .footer-line, #disclaimer .footer-bottom { color:#d9cadb; font-size:12px; }
+#disclaimer .footer-disclaimer p { color:#e7dbe8; font-size:14px; line-height:1.65; }
+#disclaimer .footer-disclaimer h2 { color:#fff3e6; font-size:15px; }
+#disclaimer .footer-main, #disclaimer .footer-disclaimer { border-color:#64506a; }
+#disclaimer a { color:inherit; }
+#disclaimer .back-top { color:#e7dbe8; font-size:11px; }
+#disclaimer a:hover { color:#ffe0ab; }
+#disclaimer a:focus-visible { outline:2px solid #ffe0ab; outline-offset:4px; }

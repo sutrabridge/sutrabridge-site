@@ -53,3 +53,7 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 - Replaced the repeated industry orbit with a wide tabbed capabilities area. Real estate now leads with project finance, management reporting, reconciliation, exception flags and payroll tracking.
 - Added site-wide cursor lighting and local depth effects across the main sections, with stable targets and reduced-motion support.
 - Replaced the generic order example and real-estate discovery concept with a clearly labelled real-estate finance review concept and a distinct storefront concept. Kept contact links and the static stack unchanged.
+
+## 2026-12-08 — Footer readability
+
+- Removed the cursor-following glow beneath footer text. Increased text contrast and size on a solid dark background. Kept the motion effects elsewhere.
