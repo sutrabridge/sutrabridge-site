@@ -88,3 +88,7 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 ## 2026-12-09 — Website enquiry form
 
 - Added a public Google Form link under Start a conversation. Email, phone and WhatsApp are still available. The private tracker and folders are not linked from the site.
+
+## 2026-12-09 — Separate attachment form
+
+- Added an optional signed-in upload link under Start a conversation. The main enquiry still does not require sign-in. The upload form accepts files or a ZIP; Drive folder links remain available in the main form.
