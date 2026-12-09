@@ -98,3 +98,5 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 ## 2026-12-09 — Upload without a Google account
 
 - The enquiry now offers an optional, expiring upload link by email. It accepts local files and folder ZIPs without a Google login. The Google sign-in upload and private Drive link remain as alternatives.
+
+- Simplified the contact card to one no-account upload option. Removed the public Google sign-in alternative.
