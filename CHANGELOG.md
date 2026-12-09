@@ -94,3 +94,7 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 - Added an optional signed-in upload link under Start a conversation. The main enquiry still does not require sign-in. The upload form accepts files or a ZIP; Drive folder links remain available in the main form.
 
 - Made the optional upload link bold and underlined so clients can spot it in the contact card.
+
+## 2026-12-09 — Upload without a Google account
+
+- The enquiry now offers an optional, expiring upload link by email. It accepts local files and folder ZIPs without a Google login. The Google sign-in upload and private Drive link remain as alternatives.
