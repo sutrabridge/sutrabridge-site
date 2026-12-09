@@ -422,3 +422,12 @@ body{font-size:16px;line-height:1.6}
   .topbar .nav-cta { display:none; }
   #home,#services,#workflow-lab,#industries,#work,#approach,#about,#contact { scroll-margin-top:83px; }
 }
+
+#contact .contact-upload-link {
+  color: #4f3140;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+#contact .contact-upload-link:hover { color: #672642; text-decoration-thickness: 2px; }
+#contact .contact-upload-link:focus-visible { outline-color: #672642; }

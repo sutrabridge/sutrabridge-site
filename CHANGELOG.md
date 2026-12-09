@@ -92,3 +92,5 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 ## 2026-12-09 — Separate attachment form
 
 - Added an optional signed-in upload link under Start a conversation. The main enquiry still does not require sign-in. The upload form accepts files or a ZIP; Drive folder links remain available in the main form.
+
+- Made the optional upload link bold and underlined so clients can spot it in the contact card.
