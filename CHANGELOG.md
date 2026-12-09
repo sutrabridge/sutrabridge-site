@@ -80,3 +80,7 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 - Restored the approved “Connect your systems. Cut manual work.” headline; kept the hero paragraph and mission copy.
 - Matched header links to the page sequence and added Workflow Explorer and About. Kept the contact button on desktop and added a matching entry inside the compact menu.
 - Ordered the page as services, workflow examples, industries, concept work, approach, About and contact. Adjusted the menu breakpoint and anchor offsets for the sticky header.
+
+## 2026-12-09 — Concept Demos label
+
+- Matched the navigation label and section heading to “Concept Demos.” The examples and their disclaimer are unchanged.
