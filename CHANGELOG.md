@@ -84,3 +84,7 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 ## 2026-12-09 — Concept Demos label
 
 - Matched the navigation label and section heading to “Concept Demos.” The examples and their disclaimer are unchanged.
+
+## 2026-12-09 — Website enquiry form
+
+- Added a public Google Form link under Start a conversation. Email, phone and WhatsApp are still available. The private tracker and folders are not linked from the site.
