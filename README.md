@@ -1,32 +1,12 @@
-# SutraBridge Technologies
+# SutraBridge Technologies | Live React build
 
-Responsive portfolio site for SutraBridge Technologies, positioning the studio around four core services: web and e-commerce, finance and reporting, ERP and integrations, and AI automation. The homepage has a linked service orbit, page-wide cursor lighting, and a wide industry selector. The featured finance concept uses native HTML disclosures.
+**Live:** https://sutrabridge.github.io/sutrabridge-site/
 
-## Live site
+This branch (`main`) holds the generated static files used by GitHub Pages. It is not the source editing branch. Build published from React source commit `f3b670233f9c97c3f5c57b494bec8fcc1a762a40`.
 
-https://sutrabridge.github.io/sutrabridge-site/
+- [React source and build commands](https://github.com/sutrabridge/sutrabridge-site/tree/react-site-copy)
+- [Control-by-control learning guide](https://github.com/sutrabridge/sutrabridge-site/blob/react-site-copy/docs/HOW-THE-SITE-WORKS.md)
+- [Static site backup](https://github.com/sutrabridge/sutrabridge-site/tree/backup%2Fstatic-site-2026-12-12)
+- [Release history](CHANGELOG.md)
 
-The public source repository is https://github.com/sutrabridge/sutrabridge-site. GitHub Pages publishes the root of the `main` branch.
-
-## Preview locally
-
-Open `index.html` in a modern browser. Google Fonts load when an internet connection is available; system sans-serif fonts are used as a fallback.
-
-## UX and accessibility notes
-
-- Content starts with customer and team needs, then explains services in plain language.
-- The page includes a skip link, keyboard-visible focus, labelled navigation, an Escape-to-close mobile menu, responsive layouts, and reduced-motion handling.
-- The service orbit links to the four capability cards. The industry selector supports hover, click, tap and arrow-key navigation. Without JavaScript, sector links jump to visible content. Reduced-motion users get a static composition.
-- Finance and all three other services share the same resting color and hover treatment.
-- Concept demos are identified as concepts. Sample dashboard data is illustrative, not a business result.
-- The contact links use the owner-provided Gmail address and phone number. Confirm they can receive enquiries.
-
-## Portfolio note and copyright
-
-The footer uses a short, client-friendly note explaining that portfolio examples are concepts rather than client projects and that each project's scope, timing, and deliverables are agreed before work begins. The separate copyright line displays the current year.
-
-## Work independently in Antigravity and Codex
-
-The Antigravity workspace stays in `outputs/sutrabridge-site` on `main`. Codex works in the separate `work/codex-publish` Git worktree on `codex/site-ux-disclosures`. Each workspace has its own files and branch, so edits do not overwrite each other. Review and merge branch changes before publishing them to `main`; GitHub Pages deploys from `main`.
-
-See [CHANGELOG.md](CHANGELOG.md) for the work history.
+For future changes, edit the React source, run its build and browser checks, and publish only the reviewed `dist/` output to this branch. Do not hand-edit the compiled files. The public enquiry form and Gmail/Sheets/Drive workflow are unchanged and managed outside GitHub.
