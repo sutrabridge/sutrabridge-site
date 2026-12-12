@@ -1,6 +1,6 @@
 # SutraBridge Technologies | React edition
 
-This is a separate React copy of the existing SutraBridge site. It keeps the same content, CSS, section links, service orbit, menus, concept demos, and enquiry destination. The [live site](https://sutrabridge.github.io/sutrabridge-site/) still comes from the root of `main`. This branch does not deploy it.
+This is the working source for the [live public SutraBridge website](https://sutrabridge.github.io/sutrabridge-site/). The React edition retains the existing content, CSS, section links, orbit, menus, concept demos and enquiry destination. Edit the React source here; GitHub Pages serves the compiled output from `main`.
 
 ## Read this first
 
@@ -26,7 +26,7 @@ npx playwright install chromium
 npm test
 ```
 
-`npm run build` writes a static, pre-rendered site to `dist/`. The JavaScript and CSS outputs use relative URLs; the build can be hosted at a subpath such as `/sutrabridge-site/`. Do not publish the raw React source or deploy this branch by pointing the existing Pages branch setting at it. Publishing later requires a separate approval and a build-to-Pages workflow or another static host for `dist/`. No deployment workflow or production configuration is changed by this branch.
+`npm run build` writes a static, pre-rendered site to `dist/`. The JavaScript and CSS outputs use relative URLs; the build can be hosted at a subpath such as `/sutrabridge-site/`. Do not publish the raw React source or deploy this branch by pointing the existing Pages branch setting at it. Production is already configured to publish the root of `main`. After testing, copy only the built `dist/` output into a clean checkout of `main` for the reviewed release, keep the root `.nojekyll` file, update the release notes and verify the public site. Pushing a source edit here does not automatically change production. The first React release is [commit `a5e2d1c`](https://github.com/sutrabridge/sutrabridge-site/commit/a5e2d1cb2b3c2c0201ba2befd7c1bfc057183ade).
 
 ## What is and is not React
 
