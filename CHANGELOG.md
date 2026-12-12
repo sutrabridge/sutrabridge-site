@@ -100,3 +100,10 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 - The enquiry now offers an optional, expiring upload link by email. It accepts local files and folder ZIPs without a Google login. The Google sign-in upload and private Drive link remain as alternatives.
 
 - Simplified the contact card to one no-account upload option. Removed the public Google sign-in alternative.
+
+## 2026-12-12 — React copy on a separate branch
+
+- Ported the full public frontend to React and Vite while retaining the existing page content, styles, links and responsive design.
+- Reimplemented mobile navigation and industry tabs with React state. Kept native anchor and disclosure interactions, and moved pointer motion into a React hook.
+- Kept the existing Google Forms, Apps Script, Gmail, Sheets and Drive workflow. No deployment, data migration or backend change.
+- Added a beginner's control-to-code guide and browser regression tests. The existing HTML/CSS/JavaScript site remains live on `main`.

@@ -1,0 +1,5 @@
+export function Approach() {
+  return (
+<section className="approach-section" id="approach" data-gravity=""><div className="wrap"><div className="eyebrow">HOW WE WORK</div><div className="approach-head"><h2>Clear steps.<br /><em>No mystery.</em></h2><p>We start with the people doing the work. Then we test a small version with them before building the full solution.</p></div><div className="steps"><article data-gravity=""><span>01</span><h3>Understand</h3><p>We learn about your users, goals, constraints and current workflow.</p></article><article data-gravity=""><span>02</span><h3>Shape</h3><p>We sketch the workflow, test an early prototype with users and agree what to build.</p></article><article data-gravity=""><span>03</span><h3>Build</h3><p>We develop in visible steps and review progress with you along the way.</p></article><article data-gravity=""><span>04</span><h3>Improve</h3><p>We refine the details and plan sensible next steps after launch.</p></article></div></div></section>
+  );
+}

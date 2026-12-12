@@ -1,32 +1,38 @@
-# SutraBridge Technologies
+# SutraBridge Technologies | React edition
 
-Responsive portfolio site for SutraBridge Technologies, positioning the studio around four core services: web and e-commerce, finance and reporting, ERP and integrations, and AI automation. The homepage has a linked service orbit, page-wide cursor lighting, and a wide industry selector. The featured finance concept uses native HTML disclosures.
+This is a separate React copy of the existing SutraBridge site. It keeps the same content, CSS, section links, service orbit, menus, concept demos, and enquiry destination. The [live site](https://sutrabridge.github.io/sutrabridge-site/) still comes from the root of `main`. This branch does not deploy it.
 
-## Live site
+## Read this first
 
-https://sutrabridge.github.io/sutrabridge-site/
+- [How the site works: a beginner’s guide to every control](docs/HOW-THE-SITE-WORKS.md)
+- [Verification and test limits](docs/TEST-NOTES.md)
+- [Change history](CHANGELOG.md)
 
-The public source repository is https://github.com/sutrabridge/sutrabridge-site. GitHub Pages publishes the root of the `main` branch.
+## Open the React copy
 
-## Preview locally
+Use Node.js 22.12 or newer. From this branch:
 
-Open `index.html` in a modern browser. Google Fonts load when an internet connection is available; system sans-serif fonts are used as a fallback.
+```sh
+npm ci
+npm run dev
+```
 
-## UX and accessibility notes
+Open the local URL printed in the terminal. For the production build and test:
 
-- Content starts with customer and team needs, then explains services in plain language.
-- The page includes a skip link, keyboard-visible focus, labelled navigation, an Escape-to-close mobile menu, responsive layouts, and reduced-motion handling.
-- The service orbit links to the four capability cards. The industry selector supports hover, click, tap and arrow-key navigation. Without JavaScript, sector links jump to visible content. Reduced-motion users get a static composition.
-- Finance and all three other services share the same resting color and hover treatment.
-- Concept demos are identified as concepts. Sample dashboard data is illustrative, not a business result.
-- The contact links use the owner-provided Gmail address and phone number. Confirm they can receive enquiries.
+```sh
+npm run build
+npm run preview
+npx playwright install chromium
+npm test
+```
 
-## Portfolio note and copyright
+`npm run build` writes a static, pre-rendered site to `dist/`. The JavaScript and CSS outputs use relative URLs; the build can be hosted at a subpath such as `/sutrabridge-site/`. Do not publish the raw React source or deploy this branch by pointing the existing Pages branch setting at it. Publishing later requires a separate approval and a build-to-Pages workflow or another static host for `dist/`. No deployment workflow or production configuration is changed by this branch.
 
-The footer uses a short, client-friendly note explaining that portfolio examples are concepts rather than client projects and that each project's scope, timing, and deliverables are agreed before work begins. The separate copyright line displays the current year.
+## What is and is not React
 
-## Work independently in Antigravity and Codex
+- React renders the complete SutraBridge homepage. React state controls mobile navigation and industry panels; browser-native anchors and disclosures are kept where simpler.
+- The CSS and pointer treatment preserve the existing design. The animation hook honors reduced motion and only moves decorative effects on hover-capable devices.
+- The public enquiry link still opens Google Forms. Apps Script, Gmail, Sheets and Drive continue handling the enquiry and secured, optional upload outside React. There is no new database, API, analytics, account flow or data collection.
+- Do not commit credentials, personal upload links, client documents or the private tracker URL. This is the public source repository; operational details belong in the private handoff.
 
-The Antigravity workspace stays in `outputs/sutrabridge-site` on `main`. Codex works in the separate `work/codex-publish` Git worktree on `codex/site-ux-disclosures`. Each workspace has its own files and branch, so edits do not overwrite each other. Review and merge branch changes before publishing them to `main`; GitHub Pages deploys from `main`.
-
-See [CHANGELOG.md](CHANGELOG.md) for the work history.
+The production build includes server-rendered HTML for viewability before JavaScript loads and uses React hydration to activate the interactive controls. See the [React entry-point docs](https://react.dev/reference/react-dom/client/hydrateRoot) and [Vite deployment guide](https://vite.dev/guide/static-deploy) for the underlying tooling.
