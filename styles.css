@@ -88,7 +88,12 @@ body{font-size:16px;line-height:1.6}
 .hero { min-height: 590px; column-gap: clamp(28px, 5vw, 70px); }
 .hero h1 { font-size: clamp(2rem, 4vw, 3.55rem); letter-spacing: -.058em; line-height: 1.08; }
 .hero-eyebrow { line-height: 1.6; }
-.hero-eyebrow .pulse { flex: 0 0 7px; }
+.hero-eyebrow .hero-orbit-mark {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  transform: scale(.78);
+}
 .hero-lede { max-width: 31rem; }
 .hero-actions { flex-wrap: wrap; }
 .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

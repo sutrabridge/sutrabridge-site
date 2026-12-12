@@ -1,8 +1,12 @@
+function OrbitMark({ className = '' }) {
+  return <span className={`brand-mark ${className}`.trim()} aria-hidden="true"><i /><i /><i /></span>;
+}
+
 export function Hero() {
   return (
 <section className="hero wrap" id="home" data-motion-section="">
       <div className="hero-copy">
-        <div className="eyebrow hero-eyebrow"><span className="pulse" aria-hidden="true"></span> WEB, FINANCE, ERP &amp; AI AUTOMATION</div>
+        <div className="eyebrow hero-eyebrow"><OrbitMark className="hero-orbit-mark" /> WEB, FINANCE, ERP &amp; AI AUTOMATION</div>
         <h1>Connect your systems.<br /><em>Cut manual work.</em></h1>
         <p className="hero-lede">We build websites and online stores, connect ERP and finance systems, and automate reporting and routine admin. That gives your team more time to serve customers and make decisions.</p>
         <div className="hero-actions">
@@ -20,7 +24,7 @@ export function Hero() {
               <circle cx="107" cy="97" r="4"/><circle cx="360" cy="232" r="4"/><circle cx="271" cy="286" r="3"/><circle cx="330" cy="60" r="3"/>
               <path className="orbit-spokes" d="M240 170L141 78M240 170L361 94M240 170L350 258M240 170L119 246"/>
             </svg>
-            <div className="orbit-core" aria-hidden="true"><span className="brand-mark"><i></i><i></i><i></i></span><strong>SutraBridge</strong></div>
+            <div className="orbit-core" aria-hidden="true"><OrbitMark /><strong>SutraBridge</strong></div>
             <a className="orbit-node orbit-node-1" href="#service-web"><span className="orbit-pill"><span className="orbit-dot" aria-hidden="true"></span>Web</span></a>
             <a className="orbit-node orbit-node-2" href="#service-erp"><span className="orbit-pill"><span className="orbit-dot" aria-hidden="true"></span>ERP</span></a>
             <a className="orbit-node orbit-node-3" href="#service-ai"><span className="orbit-pill"><span className="orbit-dot" aria-hidden="true"></span>AI &amp; Automation</span></a>

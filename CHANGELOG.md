@@ -107,3 +107,7 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 - Reimplemented mobile navigation and industry tabs with React state. Kept native anchor and disclosure interactions, and moved pointer motion into a React hook.
 - Kept the existing Google Forms, Apps Script, Gmail, Sheets and Drive workflow. No deployment, data migration or backend change.
 - Added a beginner's control-to-code guide and browser regression tests. The existing HTML/CSS/JavaScript site remains live on `main`.
+
+## 2026-12-12 — SutraBridge mark beside the hero label
+
+- Replaced the orange dot next to the hero service label with the same three-ring brand mark used in the main orbit. No changes to the wording, enquiry flow or service orbit behavior.

@@ -11,6 +11,10 @@ test('desktop layout, hydration, public contact links and footer', async ({ page
     await expect(page.locator('#' + id)).toBeVisible();
   }
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(/Connect your systems\./);
+  const eyebrow = page.locator('.hero-eyebrow');
+  await expect(eyebrow.locator('.hero-orbit-mark')).toBeVisible();
+  await expect(eyebrow.locator('.hero-orbit-mark > i')).toHaveCount(3);
+  await expect(eyebrow.locator('.pulse')).toHaveCount(0);
   await expect(page.getByRole('tab', { name: 'Real estate' })).toHaveAttribute('aria-selected', 'true');
   await expect(page.getByRole('link', { name: /Send a project enquiry/ })).toHaveAttribute(
     'href', 'https://docs.google.com/forms/d/e/1FAIpQLSdmw4dfK4VX4erhgnEmIRH2ndwWm-aszt6VPWojkjYUgDI2tA/viewform',
