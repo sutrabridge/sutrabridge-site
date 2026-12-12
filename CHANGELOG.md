@@ -112,3 +112,7 @@ The user's Antigravity workspace remains in `outputs/sutrabridge-site` on `main`
 
 - Switched GitHub Pages from the original handwritten frontend to the tested React static build from `f3b670233f9c97c3f5c57b494bec8fcc1a762a40`. No Pages settings changed.
 - Kept the original design, existing URLs and Google enquiry workflow. React is the source for future development; the original remains under the static backup branch.
+
+## 2026-12-12 — Hero orbit logo
+
+- Replaced the orange dot beside the hero service label with the existing SutraBridge orbit logo. The rest of the page and the existing enquiry flow are unchanged.

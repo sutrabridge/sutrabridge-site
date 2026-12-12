@@ -2,7 +2,7 @@
 
 **Live:** https://sutrabridge.github.io/sutrabridge-site/
 
-This branch (`main`) holds the generated static files used by GitHub Pages. It is not the source editing branch. Build published from React source commit `f3b670233f9c97c3f5c57b494bec8fcc1a762a40`.
+This branch (`main`) holds the generated static files used by GitHub Pages. It is not the source editing branch. Build published from React source commit `f5bb906d4872d4214907f415c97baa48d2dd96cf`.
 
 - [React source and build commands](https://github.com/sutrabridge/sutrabridge-site/tree/react-site-copy)
 - [Control-by-control learning guide](https://github.com/sutrabridge/sutrabridge-site/blob/react-site-copy/docs/HOW-THE-SITE-WORKS.md)
