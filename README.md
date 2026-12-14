@@ -10,6 +10,14 @@ This is the working source for the [live public SutraBridge website](https://sut
 
 ## Open the React copy
 
+- **Browser:** [Open the React source in StackBlitz](https://stackblitz.com/github/sutrabridge/sutrabridge-site/tree/react-site-copy). This imports the frontend for preview; edits there do not publish or automatically update the GitHub source branch.
+- **VS Code:** Clone the editable branch (not the compiled `main` branch), then open its folder:
+
+```sh
+git clone --branch react-site-copy https://github.com/sutrabridge/sutrabridge-site.git
+cd sutrabridge-site
+```
+
 Use Node.js 22.12 or newer. From this branch:
 
 ```sh
